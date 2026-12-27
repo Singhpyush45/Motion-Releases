@@ -1,23 +1,25 @@
 {
-    "version": "4.8.2",
-    "buildCode": 50,
-    "releasedAt": "2026-12-27T12:53:45Z",
-    "mandatory": false,
-    "title": "Motion v4.8.2 Update",
-    "highlights": [
-        "Remove legacy v3.6.0 update banner",
-        "Verify direct in-app auto-update"
-    ],
-    "desktop": {
-        "version": "4.8.2",
-        "buildCode": 50,
-        "url": "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.2/Motion-Setup-4.8.2-x64.exe",
-        "sizeMB": 130.5
-    },
-    "android": {
-        "version": "4.8.2",
-        "buildCode": 50,
-        "url": "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.2/Motion-Android-v4.8.2.apk",
-        "sizeMB": 103.9
-    }
+    "version":  "4.8.3",
+    "buildCode":  51,
+    "releasedAt":  "2026-12-27T14:16:30Z",
+    "mandatory":  false,
+    "title":  "Motion v4.8.3 Update",
+    "highlights":  [
+                       "Manual Join Stage for Private Rooms",
+                       "Unified Auto-Adjusting Profile \u0026 Video Call Grid",
+                       "Auto-jump to Live Stage",
+                       "Fixed Chat input focus boundary"
+                   ],
+    "desktop":  {
+                    "version":  "4.8.3",
+                    "buildCode":  51,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.3/Motion-Setup-4.8.3-x64.exe",
+                    "sizeMB":  130.5
+                },
+    "android":  {
+                    "version":  "4.8.3",
+                    "buildCode":  51,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.3/Motion-Android-v4.8.3.apk",
+                    "sizeMB":  103.9
+                }
 }
