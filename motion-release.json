@@ -1,25 +1,25 @@
 {
-    "version":  "4.8.3",
-    "buildCode":  51,
-    "releasedAt":  "2026-12-27T14:16:30Z",
+    "version":  "4.8.4",
+    "buildCode":  52,
+    "releasedAt":  "2026-12-27T17:16:37Z",
     "mandatory":  false,
-    "title":  "Motion v4.8.3 Update",
+    "title":  "Motion v4.8.4 Update",
     "highlights":  [
-                       "Manual Join Stage for Private Rooms",
-                       "Unified Auto-Adjusting Profile & Video Call Grid",
-                       "Auto-jump to Live Stage",
-                       "Fixed Chat input focus boundary"
+                       "Responsive layout for all laptop resolutions & DPI scaling",
+                       "Balanced 3-person centered stage grid",
+                       "Tablet \u0026 Landscape phone stage optimization",
+                       "Fixed Live Stage tab \u0026 CAM badge contrast"
                    ],
     "desktop":  {
-                    "version":  "4.8.3",
-                    "buildCode":  51,
-                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.3/Motion-Setup-4.8.3-x64.exe",
+                    "version":  "4.8.4",
+                    "buildCode":  52,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.4/Motion-Setup-4.8.4-x64.exe",
                     "sizeMB":  130.5
                 },
     "android":  {
-                    "version":  "4.8.3",
-                    "buildCode":  51,
-                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.3/Motion-Android-v4.8.3.apk",
+                    "version":  "4.8.4",
+                    "buildCode":  52,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.4/Motion-Android-v4.8.4.apk",
                     "sizeMB":  103.9
                 }
 }
