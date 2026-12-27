@@ -1,0 +1,23 @@
+{
+    "version":  "4.8.1",
+    "buildCode":  49,
+    "releasedAt":  "2026-12-27T12:14:52Z",
+    "mandatory":  false,
+    "title":  "Motion v4.8.1 Update",
+    "highlights":  [
+                       "Auto-update live test",
+                       "Version bump check"
+                   ],
+    "desktop":  {
+                    "version":  "4.8.1",
+                    "buildCode":  49,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.1/Motion-Setup-4.8.1-x64.exe",
+                    "sizeMB":  130.5
+                },
+    "android":  {
+                    "version":  "4.8.1",
+                    "buildCode":  49,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.1/Motion-Android-v4.8.1.apk",
+                    "sizeMB":  103.9
+                }
+}
