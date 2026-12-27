@@ -1,24 +1,24 @@
 {
-    "version":  "4.8.5",
-    "buildCode":  53,
-    "releasedAt":  "2026-12-27T18:08:22Z",
+    "version":  "4.8.9",
+    "buildCode":  59,
+    "releasedAt":  "2026-12-27T19:58:21Z",
     "mandatory":  false,
-    "title":  "Motion v4.8.5 Update",
+    "title":  "Motion v4.8.9 Update",
     "highlights":  [
-                       "Smooth zero-wobble slide transition across Chat",
-                       "Live Stage \u0026 Watch Party",
-                       "Interactive Windows Setup Wizard after in-app update download"
+                       "Fixed YouTube self-pausing sync loop on Desktop",
+                       "Fixed Android WebView YouTube Error 152-4",
+                       "Added Clear button \u0026 bidirectional Play/Pause sync on Mobile Watch Party"
                    ],
     "desktop":  {
-                    "version":  "4.8.5",
-                    "buildCode":  53,
-                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.5/Motion-Setup-4.8.5-x64.exe",
+                    "version":  "4.8.9",
+                    "buildCode":  59,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.9/Motion-Setup-4.8.9-x64.exe",
                     "sizeMB":  130.5
                 },
     "android":  {
-                    "version":  "4.8.5",
-                    "buildCode":  53,
-                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.5/Motion-Android-v4.8.5.apk",
+                    "version":  "4.8.9",
+                    "buildCode":  59,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v4.8.9/Motion-Android-v4.8.9.apk",
                     "sizeMB":  103.9
                 }
 }
