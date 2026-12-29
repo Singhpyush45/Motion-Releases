@@ -1,27 +1,29 @@
 {
-    "version":  "5.2.0",
-    "buildCode":  60,
-    "releasedAt":  "2026-12-28T19:50:58Z",
+    "version":  "5.3.0",
+    "buildCode":  61,
+    "releasedAt":  "2026-12-29T16:42:35Z",
     "mandatory":  false,
-    "title":  "Motion v5.2.0 — Liquid Glass Pro",
+    "title":  "Motion v5.3.0 — Liquid Glass Pro Next-Level",
     "highlights":  [
-                       "8.5s 4-Act Cinematic Intro \u0026 zero-blank Electron boot",
-                       "Zero-lag 30 FPS camera fast-path \u0026 Quick Live Reactions tray",
-                       "Voice Pro (0-200% per-user volume, 3-bar signal, PTT, global hotkeys, Mini-PiP)",
-                       "Watch Party Pro (non-overlapping HUD, oEmbed titles/thumbs, Host Lock, 3-ring halo)",
-                       "Chat Pro (Ctrl+K Command Palette, pinned strip, inline polls, @mentions, typing dots)",
-                       "Windows System Tray (minimize-to-tray), Ctrl+/ cheat sheet & Ctrl+Shift+S status"
+                       "Voice Notes with live waveform \u0026 1x / 1.5x / 2x playback",
+                       "Live Screen Draw / Neon Telestrator (Laser \u0026 Pen synced across Laptop \u0026 Phone)",
+                       "Dynamic Cinema Ambilight Glow \u0026 synced .SRT / .VTT Watch Party Subtitles",
+                       "In-Call Mini-Games Drawer (Scribble, Tic-Tac-Toe \u0026 Fast Trivia over LiveKit)",
+                       "Instant Replay Recorder (Save Last 30s .webm clip in 1 click)",
+                       "WhatsApp-style compact chat, Emoji Reactors Viewer, Edit/Delete, Unread Badges \u0026 Spotify/GitHub/Instagram rich cards",
+                       "Global Pin/Unpin fix, Mobile Poll \u0026 Search parity, and Host Shield (Force-Rename, Lock Names, Force-Mute \u0026 Name Filter)",
+                       "Redesigned Ctrl+K Command Palette, WGC/MediaFoundation stability, Camera/Music-Share guards \u0026 UI smoothness fixes"
                    ],
     "desktop":  {
-                    "version":  "5.2.0",
-                    "buildCode":  60,
-                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v5.2.0/Motion-Desktop-Setup-v5.2.0.exe",
+                    "version":  "5.3.0",
+                    "buildCode":  61,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v5.3.0/Motion-Desktop-Setup-v5.3.0.exe",
                     "sizeMB":  130.5
                 },
     "android":  {
-                    "version":  "5.2.0",
-                    "buildCode":  60,
-                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v5.2.0/Motion-Android-v5.2.0.apk",
+                    "version":  "5.3.0",
+                    "buildCode":  61,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v5.3.0/Motion-Android-v5.3.0.apk",
                     "sizeMB":  103.9
                 }
 }
