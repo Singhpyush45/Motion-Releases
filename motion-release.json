@@ -3,7 +3,7 @@
     "buildCode":  62,
     "releasedAt":  "2026-12-31T22:39:07Z",
     "mandatory":  false,
-    "title":  "Motion v5.4.0 — Liquid Glass Arcade, Worlds \u0026 Daily Wish",
+    "title":  "Motion v5.4.0 â€” Liquid Glass Arcade, Worlds \u0026 Daily Wish",
     "highlights":  [
                        "24 Studio Worlds \u0026 Festival Themes with live center-glide Liquid Glass backdrop",
                        "Unified 10-game live scoring, VS Card (WIN +1) \u0026 real-time Leaderboard wiring",
@@ -18,9 +18,9 @@
                     "sizeMB":  130.7
                 },
     "android":  {
-                    "version":  "5.3.0",
-                    "buildCode":  61,
-                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v5.3.0/Motion-Android-v5.3.0.apk",
-                    "sizeMB":  103.9
+                    "version":  "5.4.0",
+                    "buildCode":  62,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v5.4.0/Motion-Android-v5.4.0.apk",
+                    "sizeMB":  104
                 }
 }
