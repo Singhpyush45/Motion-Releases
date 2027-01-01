@@ -1,26 +1,24 @@
 {
-    "version":  "5.4.0",
-    "buildCode":  62,
-    "releasedAt":  "2026-12-31T23:20:24Z",
+    "version":  "5.4.3",
+    "buildCode":  65,
+    "releasedAt":  "2027-01-01T11:18:20Z",
     "mandatory":  false,
-    "title":  "Motion v5.4.0 - Liquid Glass Arcade, Worlds & Daily Wish",
+    "title":  "Motion v5.4.3 — Unified 10-Game Arcade Sync & Mobile UI Overhaul",
     "highlights":  [
-                       "24 Studio Worlds & Festival Themes with live center-glide Liquid Glass backdrop",
-                       "Unified 10-game live scoring, VS Card (WIN +1) & real-time Leaderboard wiring",
-                       "Chat, Live Stage & Watch Party Liquid Glass parity polish",
-                       "Auto-Switch Festival toggle + once-per-day Festival Wish Popup (by Rahul)",
-                       "NSIS x64 desktop packaging & updater manifest sync"
+                       "Unified 10-game Arcade sync across Desktop & Mobile (Chess, Connect 4, Dots, Wordle, Uno Lite, Tic-Tac-Toe, RPS, Memory, Draw, Trivia)",
+                       "Strict 1v1 turn-lock & fixed userId leaderboard scoring on Desktop and Mobile",
+                       "Mobile UI overhaul: compact Rooms drawer, header Theme icon, 24 Worlds + Festival Wish, clean room names & toast filter"
                    ],
     "desktop":  {
-                    "version":  "5.4.0",
-                    "buildCode":  62,
-                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v5.4.0/Motion-Desktop-Setup-v5.4.0.exe",
+                    "version":  "5.4.3",
+                    "buildCode":  65,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v5.4.3/Motion-Desktop-Setup-v5.4.3.exe",
                     "sizeMB":  130.7
                 },
     "android":  {
-                    "version":  "5.4.0",
-                    "buildCode":  62,
-                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v5.4.0/Motion-Android-v5.4.0.apk",
+                    "version":  "5.4.3",
+                    "buildCode":  65,
+                    "url":  "https://github.com/Singhpyush45/Motion-Releases/releases/download/v5.4.3/Motion-Android-v5.4.3.apk",
                     "sizeMB":  104
                 }
 }
